@@ -1,0 +1,24 @@
+{
+  "dataset_rows": 30000,
+  "unique_feature_groups": 29944,
+  "duplicate_profile_rows": 56,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "train_percentage": 80.0,
+  "test_percentage": 20.0,
+  "train_default_rate": 0.2212,
+  "test_default_rate": 0.2212,
+  "train_class_distribution": {
+    "0": 18691,
+    "1": 5309
+  },
+  "test_class_distribution": {
+    "0": 4673,
+    "1": 1327
+  },
+  "train_test_group_overlap": 0,
+  "group_leakage_check_passed": true,
+  "random_state": 42,
+  "split_method": "StratifiedGroupKFold",
+  "number_of_folds": 5
+}

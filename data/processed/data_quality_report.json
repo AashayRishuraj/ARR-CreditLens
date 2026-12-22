@@ -1,0 +1,107 @@
+{
+  "dataset": "UCI Default of Credit Card Clients",
+  "prepared_shape": [
+    30000,
+    24
+  ],
+  "missing_values": {
+    "LIMIT_BAL": 0,
+    "SEX": 0,
+    "EDUCATION": 0,
+    "MARRIAGE": 0,
+    "AGE": 0,
+    "PAY_0": 0,
+    "PAY_2": 0,
+    "PAY_3": 0,
+    "PAY_4": 0,
+    "PAY_5": 0,
+    "PAY_6": 0,
+    "BILL_AMT1": 0,
+    "BILL_AMT2": 0,
+    "BILL_AMT3": 0,
+    "BILL_AMT4": 0,
+    "BILL_AMT5": 0,
+    "BILL_AMT6": 0,
+    "PAY_AMT1": 0,
+    "PAY_AMT2": 0,
+    "PAY_AMT3": 0,
+    "PAY_AMT4": 0,
+    "PAY_AMT5": 0,
+    "PAY_AMT6": 0,
+    "default.payment.next.month": 0
+  },
+  "duplicate_complete_rows": 35,
+  "duplicate_feature_rows": 56,
+  "conflicting_duplicate_groups": 21,
+  "records_in_conflicting_groups": 46,
+  "target_distribution": {
+    "0": 23364,
+    "1": 6636
+  },
+  "categorical_code_investigation": {
+    "SEX": {
+      "undocumented_codes": []
+    },
+    "EDUCATION": {
+      "undocumented_codes": [
+        0,
+        5,
+        6
+      ]
+    },
+    "MARRIAGE": {
+      "undocumented_codes": [
+        0
+      ]
+    }
+  },
+  "repayment_code_validation": {
+    "PAY_0": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    },
+    "PAY_2": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    },
+    "PAY_3": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    },
+    "PAY_4": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    },
+    "PAY_5": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    },
+    "PAY_6": {
+      "minimum": -2,
+      "maximum": 8,
+      "invalid_codes": []
+    }
+  },
+  "negative_bill_amount_counts": {
+    "BILL_AMT1": 590,
+    "BILL_AMT2": 669,
+    "BILL_AMT3": 655,
+    "BILL_AMT4": 675,
+    "BILL_AMT5": 655,
+    "BILL_AMT6": 688
+  },
+  "preprocessing_decisions": [
+    "Renamed 23 feature columns using documented UCI definitions.",
+    "Preserved the original target column name.",
+    "Preserved all original records.",
+    "Did not remove duplicate records.",
+    "Preserved negative bill amounts.",
+    "Preserved undocumented categorical values for investigation.",
+    "Did not apply scaling, imputation or resampling."
+  ]
+}

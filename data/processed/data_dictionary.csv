@@ -1,0 +1,25 @@
+original_name,feature_name,description,data_type,role,documented_values,treatment_note
+X1,LIMIT_BAL,Amount of given credit (NT dollars),Numerical,Feature,Positive credit limit,Preserve original values pending documented preprocessing decisions
+X2,SEX,Recorded customer sex,Categorical,Feature,1=Male; 2=Female,Preserve original values pending documented preprocessing decisions
+X3,EDUCATION,Education level,Categorical,Feature,"1=Graduate school; 2=University; 3=High school; 4=Others; 0,5,6=Undocumented codes",Preserve original values pending documented preprocessing decisions
+X4,MARRIAGE,Marital status,Categorical,Feature,1=Married; 2=Single; 3=Others; 0=Undocumented code,Preserve original values pending documented preprocessing decisions
+X5,AGE,Customer age in years,Numerical,Feature,Age in years,Preserve original values pending documented preprocessing decisions
+X6,PAY_0,Repayment status in September 2005,Categorical/Ordinal,Feature,-2=No consumption; -1=Paid duly; 0=Revolving credit; 1-8=Payment delay in months,Preserve original values pending documented preprocessing decisions
+X7,PAY_2,Repayment status in August 2005,Categorical/Ordinal,Feature,Same repayment-status coding,Preserve original values pending documented preprocessing decisions
+X8,PAY_3,Repayment status in July 2005,Categorical/Ordinal,Feature,Same repayment-status coding,Preserve original values pending documented preprocessing decisions
+X9,PAY_4,Repayment status in June 2005,Categorical/Ordinal,Feature,Same repayment-status coding,Preserve original values pending documented preprocessing decisions
+X10,PAY_5,Repayment status in May 2005,Categorical/Ordinal,Feature,Same repayment-status coding,Preserve original values pending documented preprocessing decisions
+X11,PAY_6,Repayment status in April 2005,Categorical/Ordinal,Feature,Same repayment-status coding,Preserve original values pending documented preprocessing decisions
+X12,BILL_AMT1,Bill statement amount in September 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X13,BILL_AMT2,Bill statement amount in August 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X14,BILL_AMT3,Bill statement amount in July 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X15,BILL_AMT4,Bill statement amount in June 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X16,BILL_AMT5,Bill statement amount in May 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X17,BILL_AMT6,Bill statement amount in April 2005,Numerical,Feature,NT dollars; negative values preserved,Preserve original values pending documented preprocessing decisions
+X18,PAY_AMT1,Previous payment amount in September 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+X19,PAY_AMT2,Previous payment amount in August 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+X20,PAY_AMT3,Previous payment amount in July 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+X21,PAY_AMT4,Previous payment amount in June 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+X22,PAY_AMT5,Previous payment amount in May 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+X23,PAY_AMT6,Previous payment amount in April 2005,Numerical,Feature,NT dollars,Preserve original values pending documented preprocessing decisions
+default.payment.next.month,DEFAULT_PAYMENT_NEXT_MONTH,Whether the customer defaulted on payment in the next month,Binary,Target,0=No default; 1=Default,Prediction target; never use as an input feature

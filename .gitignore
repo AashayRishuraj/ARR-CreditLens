@@ -47,6 +47,13 @@ Thumbs.db
 # Dataset files
 data/raw/*
 data/processed/*
+
+# Include lightweight dataset documentation and metadata
+!data/raw/dataset_metadata.json
+!data/processed/data_dictionary.csv
+!data/processed/data_quality_report.json
+!data/processed/split_report.json
+
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
