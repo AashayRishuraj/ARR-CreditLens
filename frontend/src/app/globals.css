@@ -1,0 +1,83 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #080b12;
+  --foreground: #e8edf6;
+  --surface: #101621;
+  --surface-light: #151e2c;
+  --border: rgba(148, 163, 184, 0.12);
+  --muted: #8491a5;
+  --accent: #55d6be;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(85, 214, 190, 0.25);
+  color: white;
+}
+
+.dashboard-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.025) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(21, 30, 44, 0.94),
+    rgba(13, 19, 29, 0.97)
+  );
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.chart-tooltip {
+  background: #172131;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #e8edf6;
+  font-size: 12px;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}

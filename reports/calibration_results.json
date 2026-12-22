@@ -1,0 +1,52 @@
+{
+  "model": "Tuned XGBoost with Platt Scaling",
+  "feature_configuration": "engineered",
+  "model_training_rows": 19199,
+  "calibration_rows": 4801,
+  "test_rows": 6000,
+  "calibration_method": "Platt Scaling",
+  "calibration_split_method": "StratifiedGroupKFold",
+  "calibration_random_state": 42,
+  "threshold": 0.5,
+  "uncalibrated_test_results": {
+    "accuracy": 0.8045,
+    "precision": 0.5644891122278057,
+    "recall": 0.5079125847776941,
+    "f1": 0.5347084490281634,
+    "roc_auc": 0.7924947158321523,
+    "pr_auc": 0.5671143685319384,
+    "brier_score": 0.1445278376340866,
+    "log_loss": 0.45523080229759216,
+    "confusion_matrix": [
+      [
+        4153,
+        520
+      ],
+      [
+        653,
+        674
+      ]
+    ]
+  },
+  "calibrated_test_results": {
+    "accuracy": 0.8178333333333333,
+    "precision": 0.6647887323943662,
+    "recall": 0.3556895252449133,
+    "f1": 0.4634266077565047,
+    "roc_auc": 0.7924947158321523,
+    "pr_auc": 0.5671143685319384,
+    "brier_score": 0.13306638598442078,
+    "log_loss": 0.42301443219184875,
+    "confusion_matrix": [
+      [
+        4435,
+        238
+      ],
+      [
+        855,
+        472
+      ]
+    ]
+  },
+  "model_path": "models\\xgboost_calibrated_engineered.joblib"
+}

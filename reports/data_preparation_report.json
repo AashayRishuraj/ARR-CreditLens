@@ -1,0 +1,23 @@
+{
+  "dataset_rows": 30000,
+  "original_feature_count": 23,
+  "engineered_feature_count": 42,
+  "training_rows": 24000,
+  "testing_rows": 6000,
+  "training_default_rate": 0.2212,
+  "testing_default_rate": 0.2212,
+  "training_class_distribution": {
+    "0": 18691,
+    "1": 5309
+  },
+  "testing_class_distribution": {
+    "0": 4673,
+    "1": 1327
+  },
+  "group_overlap": 0,
+  "group_leakage_check_passed": true,
+  "original_missing_values": 0,
+  "engineered_missing_values": 966,
+  "engineered_ratio_missing_values": 966,
+  "preparation_status": "passed"
+}

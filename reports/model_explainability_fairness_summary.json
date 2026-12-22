@@ -1,0 +1,717 @@
+{
+  "project": "Credit Risk and Loan Default Prediction",
+  "dataset": "UCI Default of Credit Card Clients",
+  "model": "Final Tuned XGBoost with Platt Scaling",
+  "training_rows": 24000,
+  "test_rows": 6000,
+  "feature_count": 42,
+  "classification_threshold": 0.25,
+  "fairness_threshold": 0.25,
+  "test_metrics": {
+    "threshold": 0.25,
+    "accuracy": 0.7816666666666666,
+    "precision": 0.5052696838189709,
+    "recall": 0.6141672946495855,
+    "f1_score": 0.5544217687074829,
+    "balanced_accuracy": 0.7216995257754668,
+    "roc_auc": 0.7935556615945858,
+    "pr_auc": 0.5657446445892242,
+    "brier_score_uncalibrated": 0.14417719841003418,
+    "brier_score_calibrated": 0.1327173987890754,
+    "log_loss_uncalibrated": 0.45489200949668884,
+    "log_loss_calibrated": 0.4220221325114052,
+    "confusion_matrix": [
+      [
+        3875,
+        798
+      ],
+      [
+        512,
+        815
+      ]
+    ],
+    "true_negatives": 3875,
+    "false_positives": 798,
+    "false_negatives": 512,
+    "true_positives": 815,
+    "classification_report": {
+      "Non-default": {
+        "precision": 0.8832915431958058,
+        "recall": 0.8292317569013482,
+        "f1-score": 0.8554083885209713,
+        "support": 4673.0
+      },
+      "Default": {
+        "precision": 0.5052696838189709,
+        "recall": 0.6141672946495855,
+        "f1-score": 0.5544217687074829,
+        "support": 1327.0
+      },
+      "accuracy": 0.7816666666666666,
+      "macro avg": {
+        "precision": 0.6942806135073883,
+        "recall": 0.7216995257754668,
+        "f1-score": 0.7049150786142271,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.7996857086302959,
+        "recall": 0.7816666666666666,
+        "f1-score": 0.7888401811055549,
+        "support": 6000.0
+      }
+    }
+  },
+  "top_global_shap_features": [
+    {
+      "feature": "numerical__PAY_0",
+      "mean_absolute_shap": 0.3447566,
+      "importance_percentage": 16.710129,
+      "importance_rank": 1
+    },
+    {
+      "feature": "numerical__MAX_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.15855005,
+      "importance_percentage": 7.684818,
+      "importance_rank": 2
+    },
+    {
+      "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+      "mean_absolute_shap": 0.12788557,
+      "importance_percentage": 6.19853,
+      "importance_rank": 3
+    },
+    {
+      "feature": "numerical__BILL_AMT1",
+      "mean_absolute_shap": 0.12430183,
+      "importance_percentage": 6.024829,
+      "importance_rank": 4
+    },
+    {
+      "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_shap": 0.11977243,
+      "importance_percentage": 5.8052917,
+      "importance_rank": 5
+    },
+    {
+      "feature": "numerical__LIMIT_BAL",
+      "mean_absolute_shap": 0.09258487,
+      "importance_percentage": 4.487529,
+      "importance_rank": 6
+    },
+    {
+      "feature": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.084017016,
+      "importance_percentage": 4.07225,
+      "importance_rank": 7
+    },
+    {
+      "feature": "numerical__MIN_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.07882717,
+      "importance_percentage": 3.820702,
+      "importance_rank": 8
+    },
+    {
+      "feature": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_shap": 0.07133003,
+      "importance_percentage": 3.4573205,
+      "importance_rank": 9
+    },
+    {
+      "feature": "numerical__BILL_AMOUNT_CHANGE",
+      "mean_absolute_shap": 0.06873677,
+      "importance_percentage": 3.3316267,
+      "importance_rank": 10
+    },
+    {
+      "feature": "numerical__PAY_AMT1",
+      "mean_absolute_shap": 0.066195086,
+      "importance_percentage": 3.2084327,
+      "importance_rank": 11
+    },
+    {
+      "feature": "numerical__PAYMENT_TO_BILL_RATIO",
+      "mean_absolute_shap": 0.0635958,
+      "importance_percentage": 3.0824473,
+      "importance_rank": 12
+    },
+    {
+      "feature": "numerical__PAY_AMT2",
+      "mean_absolute_shap": 0.06177246,
+      "importance_percentage": 2.994071,
+      "importance_rank": 13
+    },
+    {
+      "feature": "numerical__TOTAL_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.052164238,
+      "importance_percentage": 2.5283668,
+      "importance_rank": 14
+    },
+    {
+      "feature": "numerical__TOTAL_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.047761504,
+      "importance_percentage": 2.314969,
+      "importance_rank": 15
+    },
+    {
+      "feature": "numerical__PAY_AMT4",
+      "mean_absolute_shap": 0.033199757,
+      "importance_percentage": 1.6091707,
+      "importance_rank": 16
+    },
+    {
+      "feature": "numerical__AGE",
+      "mean_absolute_shap": 0.032170158,
+      "importance_percentage": 1.5592667,
+      "importance_rank": 17
+    },
+    {
+      "feature": "categorical__SEX_1",
+      "mean_absolute_shap": 0.031169496,
+      "importance_percentage": 1.5107652,
+      "importance_rank": 18
+    },
+    {
+      "feature": "categorical__MARRIAGE_1",
+      "mean_absolute_shap": 0.027734619,
+      "importance_percentage": 1.3442789,
+      "importance_rank": 19
+    },
+    {
+      "feature": "numerical__AVERAGE_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.027687712,
+      "importance_percentage": 1.3420054,
+      "importance_rank": 20
+    }
+  ],
+  "top_shap_interaction_pairs": [
+    {
+      "interaction_rank": 1,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__PAYMENT_TO_BILL_RATIO",
+      "mean_absolute_interaction": 0.023566775023937225
+    },
+    {
+      "interaction_rank": 2,
+      "feature_1": "numerical__BILL_AMT1",
+      "feature_2": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.013507084921002388
+    },
+    {
+      "interaction_rank": 3,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__BILL_AMT1",
+      "mean_absolute_interaction": 0.012467863038182259
+    },
+    {
+      "interaction_rank": 4,
+      "feature_1": "numerical__MAX_REPAYMENT_DELAY",
+      "feature_2": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.012024044059216976
+    },
+    {
+      "interaction_rank": 5,
+      "feature_1": "numerical__BILL_AMT1",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.011652656830847263
+    },
+    {
+      "interaction_rank": 6,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__DELAYED_PAYMENT_MONTHS",
+      "mean_absolute_interaction": 0.009681178256869316
+    },
+    {
+      "interaction_rank": 7,
+      "feature_1": "numerical__MIN_PAYMENT_AMOUNT",
+      "feature_2": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.008816058747470379
+    },
+    {
+      "interaction_rank": 8,
+      "feature_1": "numerical__DELAYED_PAYMENT_MONTHS",
+      "feature_2": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.008790235966444016
+    },
+    {
+      "interaction_rank": 9,
+      "feature_1": "numerical__LIMIT_BAL",
+      "feature_2": "numerical__PAY_0",
+      "mean_absolute_interaction": 0.008041652850806713
+    },
+    {
+      "interaction_rank": 10,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.007612979505211115
+    }
+  ],
+  "top_interacting_features": [
+    {
+      "feature": "numerical__PAY_0",
+      "total_interaction_importance": 0.13329952955245972,
+      "interaction_rank": 1
+    },
+    {
+      "feature": "numerical__BILL_AMT1",
+      "total_interaction_importance": 0.09336511790752411,
+      "interaction_rank": 2
+    },
+    {
+      "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+      "total_interaction_importance": 0.08883973956108093,
+      "interaction_rank": 3
+    },
+    {
+      "feature": "numerical__MAX_REPAYMENT_DELAY",
+      "total_interaction_importance": 0.07221199572086334,
+      "interaction_rank": 4
+    },
+    {
+      "feature": "numerical__LIMIT_BAL",
+      "total_interaction_importance": 0.0662875846028328,
+      "interaction_rank": 5
+    },
+    {
+      "feature": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "total_interaction_importance": 0.06469814479351044,
+      "interaction_rank": 6
+    },
+    {
+      "feature": "numerical__PAYMENT_TO_BILL_RATIO",
+      "total_interaction_importance": 0.06131613627076149,
+      "interaction_rank": 7
+    },
+    {
+      "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+      "total_interaction_importance": 0.058839112520217896,
+      "interaction_rank": 8
+    },
+    {
+      "feature": "numerical__BILL_AMOUNT_CHANGE",
+      "total_interaction_importance": 0.05857593193650246,
+      "interaction_rank": 9
+    },
+    {
+      "feature": "numerical__MIN_PAYMENT_AMOUNT",
+      "total_interaction_importance": 0.058316756039857864,
+      "interaction_rank": 10
+    }
+  ],
+  "fairness_group_metrics": [
+    {
+      "sensitive_feature": "SEX",
+      "group_value": "1",
+      "sample_count": 2355,
+      "actual_defaults": 567,
+      "actual_non_defaults": 1788,
+      "observed_default_rate": 0.24076433121019108,
+      "average_predicted_probability": 0.24681047160735925,
+      "positive_prediction_rate": 0.3197452229299363,
+      "accuracy": 0.7537154989384289,
+      "precision": 0.4913678618857902,
+      "recall_tpr": 0.6525573192239859,
+      "false_positive_rate": 0.21420581655480983,
+      "false_negative_rate": 0.3474426807760141,
+      "true_negative_rate": 0.7857941834451901,
+      "brier_score": 0.13943409049324232,
+      "true_positives": 370,
+      "false_positives": 383,
+      "true_negatives": 1405,
+      "false_negatives": 197,
+      "classification_threshold": 0.25
+    },
+    {
+      "sensitive_feature": "SEX",
+      "group_value": "2",
+      "sample_count": 3645,
+      "actual_defaults": 760,
+      "actual_non_defaults": 2885,
+      "observed_default_rate": 0.2085048010973937,
+      "average_predicted_probability": 0.20450869512788322,
+      "positive_prediction_rate": 0.23593964334705075,
+      "accuracy": 0.7997256515775034,
+      "precision": 0.5174418604651163,
+      "recall_tpr": 0.5855263157894737,
+      "false_positive_rate": 0.1438474870017331,
+      "false_negative_rate": 0.4144736842105263,
+      "true_negative_rate": 0.8561525129982669,
+      "brier_score": 0.1283778078526383,
+      "true_positives": 445,
+      "false_positives": 415,
+      "true_negatives": 2470,
+      "false_negatives": 315,
+      "classification_threshold": 0.25
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "group_value": "0",
+      "sample_count": 9,
+      "actual_defaults": 2,
+      "actual_non_defaults": 7,
+      "observed_default_rate": 0.2222222222222222,
+      "average_predicted_probability": 0.24099185419354915,
+      "positive_prediction_rate": 0.3333333333333333,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.3333333333333333,
+      "recall_tpr": 0.5,
+      "false_positive_rate": 0.2857142857142857,
+      "false_negative_rate": 0.5,
+      "true_negative_rate": 0.7142857142857143,
+      "brier_score": 0.15918881859602596,
+      "true_positives": 1,
+      "false_positives": 2,
+      "true_negatives": 5,
+      "false_negatives": 1,
+      "classification_threshold": 0.25
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "group_value": "1",
+      "sample_count": 2718,
+      "actual_defaults": 637,
+      "actual_non_defaults": 2081,
+      "observed_default_rate": 0.2343635025754231,
+      "average_predicted_probability": 0.23121003140280802,
+      "positive_prediction_rate": 0.29175864606328183,
+      "accuracy": 0.7704194260485652,
+      "precision": 0.5081967213114754,
+      "recall_tpr": 0.6326530612244898,
+      "false_positive_rate": 0.18740989908697742,
+      "false_negative_rate": 0.3673469387755102,
+      "true_negative_rate": 0.8125901009130226,
+      "brier_score": 0.13665474436905814,
+      "true_positives": 403,
+      "false_positives": 390,
+      "true_negatives": 1691,
+      "false_negatives": 234,
+      "classification_threshold": 0.25
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "group_value": "2",
+      "sample_count": 3213,
+      "actual_defaults": 674,
+      "actual_non_defaults": 2539,
+      "observed_default_rate": 0.20977279800809212,
+      "average_predicted_probability": 0.2121094045371466,
+      "positive_prediction_rate": 0.24867724867724866,
+      "accuracy": 0.7917833800186741,
+      "precision": 0.5031289111389237,
+      "recall_tpr": 0.5964391691394659,
+      "false_positive_rate": 0.15636077195746356,
+      "false_negative_rate": 0.4035608308605341,
+      "true_negative_rate": 0.8436392280425364,
+      "brier_score": 0.1290815001648351,
+      "true_positives": 402,
+      "false_positives": 397,
+      "true_negatives": 2142,
+      "false_negatives": 272,
+      "classification_threshold": 0.25
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "group_value": "3",
+      "sample_count": 60,
+      "actual_defaults": 14,
+      "actual_non_defaults": 46,
+      "observed_default_rate": 0.23333333333333334,
+      "average_predicted_probability": 0.24279242596731626,
+      "positive_prediction_rate": 0.3,
+      "accuracy": 0.7666666666666667,
+      "precision": 0.5,
+      "recall_tpr": 0.6428571428571429,
+      "false_positive_rate": 0.1956521739130435,
+      "false_negative_rate": 0.35714285714285715,
+      "true_negative_rate": 0.8043478260869565,
+      "brier_score": 0.14508730237288053,
+      "true_positives": 9,
+      "false_positives": 9,
+      "true_negatives": 37,
+      "false_negatives": 5,
+      "classification_threshold": 0.25
+    }
+  ],
+  "fairness_disparity_summary": [
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "observed_default_rate",
+      "minimum_group_value": 0.20977279800809212,
+      "maximum_group_value": 0.2343635025754231,
+      "absolute_difference": 0.02459070456733098,
+      "ratio_min_to_max": 0.8950745133218122
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "average_predicted_probability",
+      "minimum_group_value": 0.2121094045371466,
+      "maximum_group_value": 0.24279242596731626,
+      "absolute_difference": 0.030683021430169655,
+      "ratio_min_to_max": 0.8736244703354129
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "positive_prediction_rate",
+      "minimum_group_value": 0.24867724867724866,
+      "maximum_group_value": 0.3333333333333333,
+      "absolute_difference": 0.08465608465608465,
+      "ratio_min_to_max": 0.746031746031746
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "accuracy",
+      "minimum_group_value": 0.6666666666666666,
+      "maximum_group_value": 0.7917833800186741,
+      "absolute_difference": 0.12511671335200747,
+      "ratio_min_to_max": 0.8419811320754716
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "precision",
+      "minimum_group_value": 0.3333333333333333,
+      "maximum_group_value": 0.5081967213114754,
+      "absolute_difference": 0.1748633879781421,
+      "ratio_min_to_max": 0.6559139784946236
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "recall_tpr",
+      "minimum_group_value": 0.5,
+      "maximum_group_value": 0.6428571428571429,
+      "absolute_difference": 0.1428571428571429,
+      "ratio_min_to_max": 0.7777777777777777
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "false_positive_rate",
+      "minimum_group_value": 0.15636077195746356,
+      "maximum_group_value": 0.2857142857142857,
+      "absolute_difference": 0.12935351375682214,
+      "ratio_min_to_max": 0.5472627018511225
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "false_negative_rate",
+      "minimum_group_value": 0.35714285714285715,
+      "maximum_group_value": 0.5,
+      "absolute_difference": 0.14285714285714285,
+      "ratio_min_to_max": 0.7142857142857143
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "true_negative_rate",
+      "minimum_group_value": 0.7142857142857143,
+      "maximum_group_value": 0.8436392280425364,
+      "absolute_difference": 0.12935351375682214,
+      "ratio_min_to_max": 0.846672002134187
+    },
+    {
+      "sensitive_feature": "MARRIAGE",
+      "metric": "brier_score",
+      "minimum_group_value": 0.1290815001648351,
+      "maximum_group_value": 0.15918881859602596,
+      "absolute_difference": 0.030107318431190855,
+      "ratio_min_to_max": 0.8108703946877431
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "observed_default_rate",
+      "minimum_group_value": 0.2085048010973937,
+      "maximum_group_value": 0.24076433121019108,
+      "absolute_difference": 0.03225953011279739,
+      "ratio_min_to_max": 0.8660120045579579
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "average_predicted_probability",
+      "minimum_group_value": 0.20450869512788322,
+      "maximum_group_value": 0.24681047160735925,
+      "absolute_difference": 0.04230177647947603,
+      "ratio_min_to_max": 0.8286062329366146
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "positive_prediction_rate",
+      "minimum_group_value": 0.23593964334705075,
+      "maximum_group_value": 0.3197452229299363,
+      "absolute_difference": 0.08380557958288554,
+      "ratio_min_to_max": 0.7378988845714536
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "accuracy",
+      "minimum_group_value": 0.7537154989384289,
+      "maximum_group_value": 0.7997256515775034,
+      "absolute_difference": 0.046010152639074486,
+      "ratio_min_to_max": 0.9424675792900766
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "precision",
+      "minimum_group_value": 0.4913678618857902,
+      "maximum_group_value": 0.5174418604651163,
+      "absolute_difference": 0.02607399857932613,
+      "ratio_min_to_max": 0.949609800498381
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "recall_tpr",
+      "minimum_group_value": 0.5855263157894737,
+      "maximum_group_value": 0.6525573192239859,
+      "absolute_difference": 0.06703100343451218,
+      "ratio_min_to_max": 0.8972795163584638
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "false_positive_rate",
+      "minimum_group_value": 0.1438474870017331,
+      "maximum_group_value": 0.21420581655480983,
+      "absolute_difference": 0.07035832955307672,
+      "ratio_min_to_max": 0.6715386599454277
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "false_negative_rate",
+      "minimum_group_value": 0.3474426807760141,
+      "maximum_group_value": 0.4144736842105263,
+      "absolute_difference": 0.06703100343451224,
+      "ratio_min_to_max": 0.8382744044119704
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "true_negative_rate",
+      "minimum_group_value": 0.7857941834451901,
+      "maximum_group_value": 0.8561525129982669,
+      "absolute_difference": 0.07035832955307675,
+      "ratio_min_to_max": 0.9178203316758597
+    },
+    {
+      "sensitive_feature": "SEX",
+      "metric": "brier_score",
+      "minimum_group_value": 0.1283778078526383,
+      "maximum_group_value": 0.13943409049324232,
+      "absolute_difference": 0.011056282640604015,
+      "ratio_min_to_max": 0.9207060296266654
+    }
+  ],
+  "intersectional_minimum_support": 30,
+  "intersectional_groups_excluded": 3,
+  "fairness_gaps": {
+    "SEX_positive_prediction_rate_gap": 0.08380557958288554,
+    "SEX_TPR_gap": 0.06703100343451218,
+    "SEX_FPR_gap": 0.07035832955307672
+  },
+  "individual_explanation": {
+    "explained_sample_index": 0,
+    "original_test_row_index": 8,
+    "actual_target": 0,
+    "actual_target_label": "Non-default",
+    "raw_model_probability": 0.23944289982318878,
+    "calibrated_default_probability": 0.13813564968317382,
+    "classification_threshold": 0.25,
+    "predicted_class": 0,
+    "predicted_class_label": "Non-default",
+    "base_value": -0.5640308260917664,
+    "original_customer_features": {
+      "LIMIT_BAL": 50000.0,
+      "SEX": 1.0,
+      "EDUCATION": 1.0,
+      "MARRIAGE": 2.0,
+      "AGE": 26.0,
+      "PAY_0": 0.0,
+      "PAY_2": 0.0,
+      "PAY_3": 0.0,
+      "PAY_4": 0.0,
+      "PAY_5": 0.0,
+      "PAY_6": 0.0,
+      "BILL_AMT1": 15329.0,
+      "BILL_AMT2": 16575.0,
+      "BILL_AMT3": 17496.0,
+      "BILL_AMT4": 17907.0,
+      "BILL_AMT5": 18375.0,
+      "BILL_AMT6": 11400.0,
+      "PAY_AMT1": 1500.0,
+      "PAY_AMT2": 1500.0,
+      "PAY_AMT3": 1000.0,
+      "PAY_AMT4": 1000.0,
+      "PAY_AMT5": 1600.0,
+      "PAY_AMT6": 0.0,
+      "DELAYED_PAYMENT_MONTHS": 0.0,
+      "MAX_REPAYMENT_DELAY": 0.0,
+      "AVG_REPAYMENT_DELAY": 0.0,
+      "TOTAL_REPAYMENT_DELAY": 0.0,
+      "RECENT_DELAY_CHANGE": 0.0,
+      "TOTAL_BILL_AMOUNT": 97082.0,
+      "AVERAGE_BILL_AMOUNT": 16180.333333333334,
+      "MAX_BILL_AMOUNT": 18375.0,
+      "MIN_BILL_AMOUNT": 11400.0,
+      "BILL_AMOUNT_CHANGE": 3929.0,
+      "TOTAL_PAYMENT_AMOUNT": 6600.0,
+      "AVERAGE_PAYMENT_AMOUNT": 1100.0,
+      "MAX_PAYMENT_AMOUNT": 1600.0,
+      "MIN_PAYMENT_AMOUNT": 0.0,
+      "PAYMENT_AMOUNT_CHANGE": 1500.0,
+      "LATEST_CREDIT_UTILIZATION": 0.30658,
+      "AVERAGE_CREDIT_UTILIZATION": 0.3236066666666666,
+      "ZERO_POSITIVE_BILL_TOTAL": 0.0,
+      "PAYMENT_TO_BILL_RATIO": 0.067983766300653
+    },
+    "top_positive_features": [
+      {
+        "feature": "numerical__LIMIT_BAL",
+        "shap_value": 0.13077670335769653
+      },
+      {
+        "feature": "numerical__TOTAL_PAYMENT_AMOUNT",
+        "shap_value": 0.08198755979537964
+      },
+      {
+        "feature": "numerical__PAY_AMT2",
+        "shap_value": 0.07507426291704178
+      },
+      {
+        "feature": "numerical__MIN_PAYMENT_AMOUNT",
+        "shap_value": 0.07210774719715118
+      },
+      {
+        "feature": "numerical__AVERAGE_PAYMENT_AMOUNT",
+        "shap_value": 0.04089120030403137
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "numerical__PAY_0",
+        "shap_value": -0.3152558207511902
+      },
+      {
+        "feature": "numerical__MAX_REPAYMENT_DELAY",
+        "shap_value": -0.11615944653749466
+      },
+      {
+        "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+        "shap_value": -0.0986659899353981
+      },
+      {
+        "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+        "shap_value": -0.09159564971923828
+      },
+      {
+        "feature": "numerical__BILL_AMOUNT_CHANGE",
+        "shap_value": -0.07736555486917496
+      }
+    ],
+    "output_scale": "XGBoost raw margin (log-odds)",
+    "note": "Positive SHAP values push the XGBoost output toward the default class. Negative values push it toward the non-default class. The calibrated probability is calculated separately using Platt Scaling."
+  },
+  "cross_validation_method": "StratifiedGroupKFold",
+  "cross_validation_folds": 5,
+  "calibration_method": "Platt Scaling",
+  "limitations": [
+    "SHAP values explain model output, not causation.",
+    "SHAP values explain the raw XGBoost margin.",
+    "Fairness gaps are descriptive comparisons.",
+    "Small groups may have unstable estimates.",
+    "External validation is required before real-world use.",
+    "This is not a legal compliance assessment."
+  ]
+}

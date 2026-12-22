@@ -1,0 +1,235 @@
+{
+  "project": "Credit Risk and Loan Default Prediction",
+  "model": "Final Tuned XGBoost",
+  "explanation_method": "SHAP TreeExplainer",
+  "explained_records": 2000,
+  "transformed_feature_count": 52,
+  "output_scale": "Raw XGBoost margin (log-odds)",
+  "top_features": [
+    {
+      "feature": "numerical__PAY_0",
+      "mean_absolute_shap": 0.3447566032409668,
+      "importance_percentage": 16.710128784179688,
+      "importance_rank": 1
+    },
+    {
+      "feature": "numerical__MAX_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.15855005383491516,
+      "importance_percentage": 7.684817790985107,
+      "importance_rank": 2
+    },
+    {
+      "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+      "mean_absolute_shap": 0.12788556516170502,
+      "importance_percentage": 6.198530197143555,
+      "importance_rank": 3
+    },
+    {
+      "feature": "numerical__BILL_AMT1",
+      "mean_absolute_shap": 0.12430182844400406,
+      "importance_percentage": 6.024828910827637,
+      "importance_rank": 4
+    },
+    {
+      "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_shap": 0.11977242678403854,
+      "importance_percentage": 5.805291652679443,
+      "importance_rank": 5
+    },
+    {
+      "feature": "numerical__LIMIT_BAL",
+      "mean_absolute_shap": 0.09258487075567245,
+      "importance_percentage": 4.4875288009643555,
+      "importance_rank": 6
+    },
+    {
+      "feature": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.08401701599359512,
+      "importance_percentage": 4.072249889373779,
+      "importance_rank": 7
+    },
+    {
+      "feature": "numerical__MIN_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.07882717251777649,
+      "importance_percentage": 3.820702075958252,
+      "importance_rank": 8
+    },
+    {
+      "feature": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_shap": 0.07133003324270248,
+      "importance_percentage": 3.45732045173645,
+      "importance_rank": 9
+    },
+    {
+      "feature": "numerical__BILL_AMOUNT_CHANGE",
+      "mean_absolute_shap": 0.06873676925897598,
+      "importance_percentage": 3.3316266536712646,
+      "importance_rank": 10
+    },
+    {
+      "feature": "numerical__PAY_AMT1",
+      "mean_absolute_shap": 0.06619508564472198,
+      "importance_percentage": 3.208432674407959,
+      "importance_rank": 11
+    },
+    {
+      "feature": "numerical__PAYMENT_TO_BILL_RATIO",
+      "mean_absolute_shap": 0.06359580159187317,
+      "importance_percentage": 3.0824472904205322,
+      "importance_rank": 12
+    },
+    {
+      "feature": "numerical__PAY_AMT2",
+      "mean_absolute_shap": 0.061772458255290985,
+      "importance_percentage": 2.9940710067749023,
+      "importance_rank": 13
+    },
+    {
+      "feature": "numerical__TOTAL_REPAYMENT_DELAY",
+      "mean_absolute_shap": 0.052164237946271896,
+      "importance_percentage": 2.528366804122925,
+      "importance_rank": 14
+    },
+    {
+      "feature": "numerical__TOTAL_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.04776150360703468,
+      "importance_percentage": 2.314969062805176,
+      "importance_rank": 15
+    },
+    {
+      "feature": "numerical__PAY_AMT4",
+      "mean_absolute_shap": 0.03319975733757019,
+      "importance_percentage": 1.60917067527771,
+      "importance_rank": 16
+    },
+    {
+      "feature": "numerical__AGE",
+      "mean_absolute_shap": 0.03217015787959099,
+      "importance_percentage": 1.5592666864395142,
+      "importance_rank": 17
+    },
+    {
+      "feature": "categorical__SEX_1",
+      "mean_absolute_shap": 0.031169496476650238,
+      "importance_percentage": 1.5107651948928833,
+      "importance_rank": 18
+    },
+    {
+      "feature": "categorical__MARRIAGE_1",
+      "mean_absolute_shap": 0.02773461863398552,
+      "importance_percentage": 1.3442789316177368,
+      "importance_rank": 19
+    },
+    {
+      "feature": "numerical__AVERAGE_PAYMENT_AMOUNT",
+      "mean_absolute_shap": 0.027687711641192436,
+      "importance_percentage": 1.3420053720474243,
+      "importance_rank": 20
+    }
+  ],
+  "individual_explanation": {
+    "explained_sample_index": 0,
+    "original_test_row_index": 8,
+    "actual_target": 0,
+    "actual_target_label": "Non-default",
+    "raw_model_probability": 0.23944289982318878,
+    "calibrated_default_probability": 0.13813564968317382,
+    "classification_threshold": 0.25,
+    "predicted_class": 0,
+    "predicted_class_label": "Non-default",
+    "base_value": -0.5640308260917664,
+    "original_customer_features": {
+      "LIMIT_BAL": 50000.0,
+      "SEX": 1.0,
+      "EDUCATION": 1.0,
+      "MARRIAGE": 2.0,
+      "AGE": 26.0,
+      "PAY_0": 0.0,
+      "PAY_2": 0.0,
+      "PAY_3": 0.0,
+      "PAY_4": 0.0,
+      "PAY_5": 0.0,
+      "PAY_6": 0.0,
+      "BILL_AMT1": 15329.0,
+      "BILL_AMT2": 16575.0,
+      "BILL_AMT3": 17496.0,
+      "BILL_AMT4": 17907.0,
+      "BILL_AMT5": 18375.0,
+      "BILL_AMT6": 11400.0,
+      "PAY_AMT1": 1500.0,
+      "PAY_AMT2": 1500.0,
+      "PAY_AMT3": 1000.0,
+      "PAY_AMT4": 1000.0,
+      "PAY_AMT5": 1600.0,
+      "PAY_AMT6": 0.0,
+      "DELAYED_PAYMENT_MONTHS": 0.0,
+      "MAX_REPAYMENT_DELAY": 0.0,
+      "AVG_REPAYMENT_DELAY": 0.0,
+      "TOTAL_REPAYMENT_DELAY": 0.0,
+      "RECENT_DELAY_CHANGE": 0.0,
+      "TOTAL_BILL_AMOUNT": 97082.0,
+      "AVERAGE_BILL_AMOUNT": 16180.333333333334,
+      "MAX_BILL_AMOUNT": 18375.0,
+      "MIN_BILL_AMOUNT": 11400.0,
+      "BILL_AMOUNT_CHANGE": 3929.0,
+      "TOTAL_PAYMENT_AMOUNT": 6600.0,
+      "AVERAGE_PAYMENT_AMOUNT": 1100.0,
+      "MAX_PAYMENT_AMOUNT": 1600.0,
+      "MIN_PAYMENT_AMOUNT": 0.0,
+      "PAYMENT_AMOUNT_CHANGE": 1500.0,
+      "LATEST_CREDIT_UTILIZATION": 0.30658,
+      "AVERAGE_CREDIT_UTILIZATION": 0.3236066666666666,
+      "ZERO_POSITIVE_BILL_TOTAL": 0.0,
+      "PAYMENT_TO_BILL_RATIO": 0.067983766300653
+    },
+    "top_positive_features": [
+      {
+        "feature": "numerical__LIMIT_BAL",
+        "shap_value": 0.13077670335769653
+      },
+      {
+        "feature": "numerical__TOTAL_PAYMENT_AMOUNT",
+        "shap_value": 0.08198755979537964
+      },
+      {
+        "feature": "numerical__PAY_AMT2",
+        "shap_value": 0.07507426291704178
+      },
+      {
+        "feature": "numerical__MIN_PAYMENT_AMOUNT",
+        "shap_value": 0.07210774719715118
+      },
+      {
+        "feature": "numerical__AVERAGE_PAYMENT_AMOUNT",
+        "shap_value": 0.04089120030403137
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "numerical__PAY_0",
+        "shap_value": -0.3152558207511902
+      },
+      {
+        "feature": "numerical__MAX_REPAYMENT_DELAY",
+        "shap_value": -0.11615944653749466
+      },
+      {
+        "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+        "shap_value": -0.0986659899353981
+      },
+      {
+        "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+        "shap_value": -0.09159564971923828
+      },
+      {
+        "feature": "numerical__BILL_AMOUNT_CHANGE",
+        "shap_value": -0.07736555486917496
+      }
+    ],
+    "output_scale": "XGBoost raw margin (log-odds)",
+    "note": "Positive SHAP values push the XGBoost output toward the default class. Negative values push it toward the non-default class. The calibrated probability is calculated separately using Platt Scaling."
+  },
+  "figures_directory": "reports\\figures\\shap",
+  "importance_csv": "reports\\shap_global_feature_importance.csv",
+  "interpretation_note": "SHAP values explain the XGBoost model's raw margin, not the final Platt-calibrated probability. Positive values increase the model output toward default; negative values decrease it."
+}

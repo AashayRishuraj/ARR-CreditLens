@@ -1,0 +1,120 @@
+{
+  "project": "Credit Risk and Loan Default Prediction",
+  "model": "Final Tuned XGBoost with Platt Scaling",
+  "dataset": "UCI Default of Credit Card Clients",
+  "feature_configuration": "engineered",
+  "training_rows": 24000,
+  "test_rows": 6000,
+  "feature_count": 42,
+  "default_threshold": 0.25,
+  "calibration_method": "Platt Scaling",
+  "cross_validation": {
+    "method": "StratifiedGroupKFold",
+    "folds": 5,
+    "fold_details": [
+      {
+        "fold": 1,
+        "training_rows": 19199,
+        "validation_rows": 4801,
+        "training_default_rate": 0.22120943799156206,
+        "validation_default_rate": 0.2212039158508644
+      },
+      {
+        "fold": 2,
+        "training_rows": 19201,
+        "validation_rows": 4799,
+        "training_default_rate": 0.22123847716264777,
+        "validation_default_rate": 0.22108772660971035
+      },
+      {
+        "fold": 3,
+        "training_rows": 19200,
+        "validation_rows": 4800,
+        "training_default_rate": 0.22119791666666666,
+        "validation_default_rate": 0.22125
+      },
+      {
+        "fold": 4,
+        "training_rows": 19200,
+        "validation_rows": 4800,
+        "training_default_rate": 0.22119791666666666,
+        "validation_default_rate": 0.22125
+      },
+      {
+        "fold": 5,
+        "training_rows": 19200,
+        "validation_rows": 4800,
+        "training_default_rate": 0.22119791666666666,
+        "validation_default_rate": 0.22125
+      }
+    ]
+  },
+  "best_hyperparameters": {
+    "classifier__subsample": 0.8,
+    "classifier__scale_pos_weight": 2.0,
+    "classifier__reg_lambda": 1.0,
+    "classifier__n_estimators": 400,
+    "classifier__min_child_weight": 7,
+    "classifier__max_depth": 3,
+    "classifier__learning_rate": 0.03,
+    "classifier__colsample_bytree": 0.7
+  },
+  "test_metrics": {
+    "threshold": 0.25,
+    "accuracy": 0.7816666666666666,
+    "precision": 0.5052696838189709,
+    "recall": 0.6141672946495855,
+    "f1_score": 0.5544217687074829,
+    "balanced_accuracy": 0.7216995257754668,
+    "roc_auc": 0.7935556615945858,
+    "pr_auc": 0.5657446445892242,
+    "brier_score_uncalibrated": 0.14417719841003418,
+    "brier_score_calibrated": 0.1327173987890754,
+    "log_loss_uncalibrated": 0.45489200949668884,
+    "log_loss_calibrated": 0.4220221325114052,
+    "confusion_matrix": [
+      [
+        3875,
+        798
+      ],
+      [
+        512,
+        815
+      ]
+    ],
+    "true_negatives": 3875,
+    "false_positives": 798,
+    "false_negatives": 512,
+    "true_positives": 815,
+    "classification_report": {
+      "Non-default": {
+        "precision": 0.8832915431958058,
+        "recall": 0.8292317569013482,
+        "f1-score": 0.8554083885209713,
+        "support": 4673.0
+      },
+      "Default": {
+        "precision": 0.5052696838189709,
+        "recall": 0.6141672946495855,
+        "f1-score": 0.5544217687074829,
+        "support": 1327.0
+      },
+      "accuracy": 0.7816666666666666,
+      "macro avg": {
+        "precision": 0.6942806135073883,
+        "recall": 0.7216995257754668,
+        "f1-score": 0.7049150786142271,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.7996857086302959,
+        "recall": 0.7816666666666666,
+        "f1-score": 0.7888401811055549,
+        "support": 6000.0
+      }
+    }
+  },
+  "model_path": "models\\final_credit_risk_model.joblib",
+  "figure_directory": "reports\\figures",
+  "methodology_note": "Calibration was fitted using out-of-fold predictions generated exclusively from the training set. The final base model was fitted on all training records. The test set was not used for model fitting, calibration or threshold selection."
+}

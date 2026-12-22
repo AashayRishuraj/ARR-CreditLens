@@ -1,0 +1,59 @@
+```gitignore
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.example.*
+*.pem
+*.key
+
+# Next.js and Node
+node_modules/
+.next/
+out/
+build/
+.vercel/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Generated files and logs
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Dataset files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS and editor files
+.vscode/
+.idea/
+
+# Large intermediate model artifacts
+models/random_forest_engineered.joblib
+models/random_forest_original.joblib

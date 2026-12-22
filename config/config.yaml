@@ -1,0 +1,19 @@
+
+project:
+  name: Credit Risk & Loan Default Prediction System
+  random_state: 42
+  target: default.payment.next.month
+  test_size: 0.20
+  cv_folds: 5
+
+paths:
+  raw_data: data/raw/default_of_credit_card_clients.csv
+  processed_data: data/processed/credit_default_cleaned.csv
+  reports: reports
+  figures: reports/figures
+  models: models
+
+risk_thresholds:
+  low_max: 0.20
+  medium_max: 0.50
+  # Portfolio demonstration thresholds only; not industry standards.

@@ -1,0 +1,194 @@
+{
+  "dataset_overview": {
+    "dataset_shape": [
+      30000,
+      24
+    ],
+    "feature_count": 23,
+    "missing_values_total": 0,
+    "target_distribution": {
+      "0": 23364,
+      "1": 6636
+    },
+    "target_percentage": {
+      "0": 77.88,
+      "1": 22.12
+    },
+    "default_rate": 0.2212,
+    "duplicate_rows": 35
+  },
+  "target_correlations": {
+    "LIMIT_BAL": {
+      "spearman_correlation": -0.16958627777128973,
+      "p_value": 2.22795086255373e-192
+    },
+    "SEX": {
+      "spearman_correlation": -0.0399605777054416,
+      "p_value": 4.395248803274794e-12
+    },
+    "EDUCATION": {
+      "spearman_correlation": 0.044368962873443094,
+      "p_value": 1.489914917593467e-14
+    },
+    "MARRIAGE": {
+      "spearman_correlation": -0.026489789964479267,
+      "p_value": 4.458435736199234e-06
+    },
+    "AGE": {
+      "spearman_correlation": 0.005148863519844661,
+      "p_value": 0.37251189686819275
+    },
+    "PAY_0": {
+      "spearman_correlation": 0.2922132153119903,
+      "p_value": 0.0
+    },
+    "PAY_2": {
+      "spearman_correlation": 0.21691875073932657,
+      "p_value": 0.0
+    },
+    "PAY_3": {
+      "spearman_correlation": 0.19477122842037808,
+      "p_value": 2.8241927197890777e-254
+    },
+    "PAY_4": {
+      "spearman_correlation": 0.17368952787447228,
+      "p_value": 7.651598768384352e-202
+    },
+    "PAY_5": {
+      "spearman_correlation": 0.15904328252424124,
+      "p_value": 3.7318129943865436e-169
+    },
+    "PAY_6": {
+      "spearman_correlation": 0.1425232152732447,
+      "p_value": 6.741940594265047e-136
+    },
+    "BILL_AMT1": {
+      "spearman_correlation": -0.025326827533909278,
+      "p_value": 1.1478959733272898e-05
+    },
+    "BILL_AMT2": {
+      "spearman_correlation": -0.01555375617850131,
+      "p_value": 0.007059163093166531
+    },
+    "BILL_AMT3": {
+      "spearman_correlation": -0.012669908803039634,
+      "p_value": 0.02820025871285103
+    },
+    "BILL_AMT4": {
+      "spearman_correlation": -0.008357064590967862,
+      "p_value": 0.14777064858518651
+    },
+    "BILL_AMT5": {
+      "spearman_correlation": -0.00685122651830854,
+      "p_value": 0.2353729175874
+    },
+    "BILL_AMT6": {
+      "spearman_correlation": -7.612488787045955e-05,
+      "p_value": 0.9894804617618835
+    },
+    "PAY_AMT1": {
+      "spearman_correlation": -0.16049312738844118,
+      "p_value": 2.959043617871913e-172
+    },
+    "PAY_AMT2": {
+      "spearman_correlation": -0.1509773960410106,
+      "p_value": 1.9256885368817073e-152
+    },
+    "PAY_AMT3": {
+      "spearman_correlation": -0.13938802702711522,
+      "p_value": 5.158063925059174e-130
+    },
+    "PAY_AMT4": {
+      "spearman_correlation": -0.12797859795409017,
+      "p_value": 9.607534049533913e-110
+    },
+    "PAY_AMT5": {
+      "spearman_correlation": -0.11658708671179431,
+      "p_value": 2.797708127850733e-91
+    },
+    "PAY_AMT6": {
+      "spearman_correlation": -0.12144363905532163,
+      "p_value": 6.175863565356483e-99
+    }
+  },
+  "statistical_tests": {
+    "AGE": {
+      "non_default_median": 34.0,
+      "default_median": 34.0,
+      "mann_whitney_u_statistic": 76966879.5,
+      "mann_whitney_p_value": 0.3725035434898616,
+      "kruskal_statistic": 0.795297355578892,
+      "kruskal_p_value": 0.3725031126820255
+    },
+    "LIMIT_BAL": {
+      "non_default_median": 150000.0,
+      "default_median": 90000.0,
+      "mann_whitney_u_statistic": 95786286.5,
+      "mann_whitney_p_value": 1.2255485818223301e-189,
+      "kruskal_statistic": 862.7564087440253,
+      "kruskal_p_value": 1.225519603253478e-189
+    },
+    "BILL_AMT1": {
+      "non_default_median": 23119.5,
+      "default_median": 20185.0,
+      "mann_whitney_u_statistic": 80252445.5,
+      "mann_whitney_p_value": 1.1510381825298247e-05,
+      "kruskal_statistic": 19.24280433979103,
+      "kruskal_p_value": 1.1510339338798795e-05
+    },
+    "PAY_AMT1": {
+      "non_default_median": 2459.5,
+      "default_median": 1636.0,
+      "mann_whitney_u_statistic": 94780733.0,
+      "mann_whitney_p_value": 4.616659199185981e-170,
+      "kruskal_statistic": 772.7155601237384,
+      "kruskal_p_value": 4.616555718871775e-170
+    }
+  },
+  "outlier_investigation": {
+    "LIMIT_BAL": {
+      "lower_bound": -235000.0,
+      "upper_bound": 525000.0,
+      "outlier_count": 167,
+      "outlier_percentage": 0.56
+    },
+    "AGE": {
+      "lower_bound": 8.5,
+      "upper_bound": 60.5,
+      "outlier_count": 272,
+      "outlier_percentage": 0.91
+    },
+    "BILL_AMT1": {
+      "lower_bound": -91739.625,
+      "upper_bound": 162389.375,
+      "outlier_count": 2400,
+      "outlier_percentage": 8.0
+    },
+    "BILL_AMT2": {
+      "lower_bound": -88547.5,
+      "upper_bound": 155538.5,
+      "outlier_count": 2395,
+      "outlier_percentage": 7.98
+    },
+    "PAY_AMT1": {
+      "lower_bound": -5009.0,
+      "upper_bound": 11015.0,
+      "outlier_count": 2745,
+      "outlier_percentage": 9.15
+    },
+    "PAY_AMT2": {
+      "lower_bound": -5417.5,
+      "upper_bound": 11250.5,
+      "outlier_count": 2714,
+      "outlier_percentage": 9.05
+    }
+  },
+  "methodology_notes": [
+    "Spearman correlation measures monotonic association.",
+    "Mann-Whitney U compares two independent distributions.",
+    "Kruskal-Wallis is equivalent to a two-group rank-based comparison here.",
+    "Statistical significance does not establish causation.",
+    "IQR outliers are flagged for investigation, not automatically removed.",
+    "P-values are exploratory and have not been adjusted for multiple testing."
+  ]
+}

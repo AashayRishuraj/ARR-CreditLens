@@ -1,0 +1,212 @@
+{
+  "project": "Credit Risk and Loan Default Prediction",
+  "model": "Final Tuned XGBoost",
+  "explanation_method": "SHAP TreeExplainer",
+  "analysis_type": "SHAP feature interaction analysis",
+  "explained_records": 500,
+  "transformed_feature_count": 52,
+  "top_interaction_pairs": [
+    {
+      "interaction_rank": 1,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__PAYMENT_TO_BILL_RATIO",
+      "mean_absolute_interaction": 0.023566775023937225
+    },
+    {
+      "interaction_rank": 2,
+      "feature_1": "numerical__BILL_AMT1",
+      "feature_2": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.013507084921002388
+    },
+    {
+      "interaction_rank": 3,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__BILL_AMT1",
+      "mean_absolute_interaction": 0.012467863038182259
+    },
+    {
+      "interaction_rank": 4,
+      "feature_1": "numerical__MAX_REPAYMENT_DELAY",
+      "feature_2": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.012024044059216976
+    },
+    {
+      "interaction_rank": 5,
+      "feature_1": "numerical__BILL_AMT1",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.011652656830847263
+    },
+    {
+      "interaction_rank": 6,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__DELAYED_PAYMENT_MONTHS",
+      "mean_absolute_interaction": 0.009681178256869316
+    },
+    {
+      "interaction_rank": 7,
+      "feature_1": "numerical__MIN_PAYMENT_AMOUNT",
+      "feature_2": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.008816058747470379
+    },
+    {
+      "interaction_rank": 8,
+      "feature_1": "numerical__DELAYED_PAYMENT_MONTHS",
+      "feature_2": "numerical__AVG_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.008790235966444016
+    },
+    {
+      "interaction_rank": 9,
+      "feature_1": "numerical__LIMIT_BAL",
+      "feature_2": "numerical__PAY_0",
+      "mean_absolute_interaction": 0.008041652850806713
+    },
+    {
+      "interaction_rank": 10,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.007612979505211115
+    },
+    {
+      "interaction_rank": 11,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__TOTAL_PAYMENT_AMOUNT",
+      "mean_absolute_interaction": 0.007461230270564556
+    },
+    {
+      "interaction_rank": 12,
+      "feature_1": "numerical__MAX_REPAYMENT_DELAY",
+      "feature_2": "numerical__TOTAL_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.007316046394407749
+    },
+    {
+      "interaction_rank": 13,
+      "feature_1": "numerical__MAX_REPAYMENT_DELAY",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.006744170095771551
+    },
+    {
+      "interaction_rank": 14,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__MAX_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.006329644005745649
+    },
+    {
+      "interaction_rank": 15,
+      "feature_1": "numerical__MAX_REPAYMENT_DELAY",
+      "feature_2": "numerical__RECENT_DELAY_CHANGE",
+      "mean_absolute_interaction": 0.006189659703522921
+    },
+    {
+      "interaction_rank": 16,
+      "feature_1": "numerical__MIN_PAYMENT_AMOUNT",
+      "feature_2": "numerical__LATEST_CREDIT_UTILIZATION",
+      "mean_absolute_interaction": 0.005664704833179712
+    },
+    {
+      "interaction_rank": 17,
+      "feature_1": "numerical__PAY_2",
+      "feature_2": "numerical__MIN_PAYMENT_AMOUNT",
+      "mean_absolute_interaction": 0.005648821126669645
+    },
+    {
+      "interaction_rank": 18,
+      "feature_1": "numerical__DELAYED_PAYMENT_MONTHS",
+      "feature_2": "numerical__TOTAL_REPAYMENT_DELAY",
+      "mean_absolute_interaction": 0.005272976588457823
+    },
+    {
+      "interaction_rank": 19,
+      "feature_1": "numerical__PAY_0",
+      "feature_2": "numerical__MIN_PAYMENT_AMOUNT",
+      "mean_absolute_interaction": 0.005119809880852699
+    },
+    {
+      "interaction_rank": 20,
+      "feature_1": "numerical__PAY_AMT1",
+      "feature_2": "numerical__PAYMENT_TO_BILL_RATIO",
+      "mean_absolute_interaction": 0.005079909227788448
+    }
+  ],
+  "top_interacting_features": [
+    {
+      "feature": "numerical__PAY_0",
+      "total_interaction_importance": 0.13329952955245972,
+      "interaction_rank": 1
+    },
+    {
+      "feature": "numerical__BILL_AMT1",
+      "total_interaction_importance": 0.09336511790752411,
+      "interaction_rank": 2
+    },
+    {
+      "feature": "numerical__LATEST_CREDIT_UTILIZATION",
+      "total_interaction_importance": 0.08883973956108093,
+      "interaction_rank": 3
+    },
+    {
+      "feature": "numerical__MAX_REPAYMENT_DELAY",
+      "total_interaction_importance": 0.07221199572086334,
+      "interaction_rank": 4
+    },
+    {
+      "feature": "numerical__LIMIT_BAL",
+      "total_interaction_importance": 0.0662875846028328,
+      "interaction_rank": 5
+    },
+    {
+      "feature": "numerical__AVERAGE_CREDIT_UTILIZATION",
+      "total_interaction_importance": 0.06469814479351044,
+      "interaction_rank": 6
+    },
+    {
+      "feature": "numerical__PAYMENT_TO_BILL_RATIO",
+      "total_interaction_importance": 0.06131613627076149,
+      "interaction_rank": 7
+    },
+    {
+      "feature": "numerical__DELAYED_PAYMENT_MONTHS",
+      "total_interaction_importance": 0.058839112520217896,
+      "interaction_rank": 8
+    },
+    {
+      "feature": "numerical__BILL_AMOUNT_CHANGE",
+      "total_interaction_importance": 0.05857593193650246,
+      "interaction_rank": 9
+    },
+    {
+      "feature": "numerical__MIN_PAYMENT_AMOUNT",
+      "total_interaction_importance": 0.058316756039857864,
+      "interaction_rank": 10
+    },
+    {
+      "feature": "numerical__AVG_REPAYMENT_DELAY",
+      "total_interaction_importance": 0.05454263091087341,
+      "interaction_rank": 11
+    },
+    {
+      "feature": "numerical__PAY_AMT1",
+      "total_interaction_importance": 0.04601408913731575,
+      "interaction_rank": 12
+    },
+    {
+      "feature": "numerical__PAY_AMT2",
+      "total_interaction_importance": 0.04037043824791908,
+      "interaction_rank": 13
+    },
+    {
+      "feature": "numerical__TOTAL_PAYMENT_AMOUNT",
+      "total_interaction_importance": 0.040085405111312866,
+      "interaction_rank": 14
+    },
+    {
+      "feature": "numerical__PAYMENT_AMOUNT_CHANGE",
+      "total_interaction_importance": 0.03433522954583168,
+      "interaction_rank": 15
+    }
+  ],
+  "output_scale": "XGBoost raw margin (log-odds)",
+  "interpretation_note": "Interaction values measure the contribution of feature pairs to the model's raw output. They do not establish causality. The interaction matrix diagonal represents main effects and is excluded from pair ranking and the interaction heatmap.",
+  "pair_csv": "reports\\shap_interaction_pairs.csv",
+  "feature_csv": "reports\\shap_feature_interaction_importance.csv",
+  "figures_directory": "reports\\figures\\shap_interactions"
+}
