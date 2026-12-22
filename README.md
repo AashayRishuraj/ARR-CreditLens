@@ -1,20 +1,18 @@
 # CreditLens — Credit Risk Intelligence & Loan Default Prediction
 
-\<p align="center">
-&#x20; \<img src="frontend/public/creditlens-banner.png" alt="CreditLens — Credit Risk and Loan Default Prediction" width="100%">
-\</p>
+
 
 \<p align="center">
 &#x20; An end-to-end machine learning platform for credit risk assessment, loan default probability prediction, model explainability and data-driven risk insights.
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=xgboost&logoColor=white](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge\&logo=xgboost\&logoColor=white)" alt="XGBoost">
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)" alt="Next.js">
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript">
-&#x20; \<img src="[https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge)" alt="SHAP">
+&#x20; ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white))
+&#x20; ![XGBoost]\([https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=xgboost&logoColor=white](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge\&logo=xgboost\&logoColor=white))
+&#x20; ![FastAPI]\([https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white))
+&#x20; ![Next.js]\([https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white))
+&#x20; ![TypeScript]\([https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white))
+&#x20; ![SHAP]\([https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge))
 \</p>
 
 ---
@@ -74,14 +72,14 @@ The final model is an optimized XGBoost classifier with Platt probability calibr
 | Brier Score (Calibrated) | 0.1327 |
 | Log Loss (Calibrated)    | 0.4220 |
 
-**Model configuration:**
+### Model Configuration
 
-- Algorithm: XGBoost
-- Probability calibration: Platt Scaling
-- Classification threshold: 0.25
-- Training observations: 24,000
-- Test observations: 6,000
-- Engineered predictors: 42
+- **Algorithm:** XGBoost
+- **Probability Calibration:** Platt Scaling
+- **Classification Threshold:** 0.25
+- **Training Observations:** 24,000
+- **Test Observations:** 6,000
+- **Engineered Predictors:** 42
 
 The training and test split uses group-aware separation to prevent identical feature profiles from crossing between the two sets.
 
@@ -137,19 +135,19 @@ These results are descriptive assessments of model behaviour and should not be i
 
 **UCI Default of Credit Card Clients**
 
-Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
+- **Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
+- **Dataset DOI:** [10.24432/C55S3H](https://doi.org/10.24432/C55S3H)
+- **Licence:** CC BY 4.0
 
-Dataset DOI: [10.24432/C55S3H](https://doi.org/10.24432/C55S3H)
-
-Dataset characteristics:
+### Dataset Characteristics
 
 - 30,000 observations.
 - 23 original predictor variables.
 - One binary target variable.
 - Historical credit-card customer information from Taiwan.
-- Target: `default.payment.next.month`.
+- Target variable: `default.payment.next.month`.
 
-Target interpretation:
+### Target Interpretation
 
 | Value | Meaning    |
 | ----- | ---------- |
@@ -158,7 +156,7 @@ Target interpretation:
 
 The dataset contains customer demographic information, credit limits, repayment status, bill amounts and previous payment amounts.
 
-The dataset is distributed under the **CC BY 4.0** licence. Refer to [DATASET_CARD.md](DATASET_CARD.md) for provenance, attribution, licensing and data limitations.
+Refer to [DATASET_CARD.md](DATASET_CARD.md) for provenance, attribution, licensing and data limitations.
 
 The raw and processed datasets are intentionally excluded from this GitHub repository. They can be recreated using the project's data acquisition and preprocessing scripts.
 
@@ -192,6 +190,7 @@ CreditLens/
 │   └── final_credit_risk_model.joblib
 │
 ├── notebooks/
+│   └── README.md
 │
 ├── reports/
 │   ├── figures/
@@ -226,23 +225,25 @@ cd ARR-CreditLens
 
 ### 2. Set Up the Python Environment
 
+Create a virtual environment:
+
 ```bash
 python -m venv .venv
 ```
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-macOS / Linux:
+**macOS / Linux:**
 
 ```bash
 source .venv/bin/activate
 ```
 
-Install the Python dependencies:
+Install Python dependencies:
 
 ```bash
 python -m pip install --upgrade pip
@@ -273,23 +274,17 @@ From the project root:
 python -m uvicorn api.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-Backend API:
+**Backend API:**
 
-```text
-http://127.0.0.1:8000
-```
+`http://127.0.0.1:8000`
 
-Interactive API documentation:
+**Interactive API Documentation:**
 
-```text
-http://127.0.0.1:8000/docs
-```
+`http://127.0.0.1:8000/docs`
 
-Health endpoint:
+**Health Endpoint:**
 
-```text
-http://127.0.0.1:8000/health
-```
+`http://127.0.0.1:8000/health`
 
 ### 5. Start the Frontend
 
@@ -301,11 +296,9 @@ npm install
 npm run dev
 ```
 
-Frontend:
+**Frontend:**
 
-```text
-http://localhost:3000
-```
+`http://localhost:3000`
 
 The backend must be running and the frontend API configuration must point to the backend address for prediction requests to work.
 
@@ -329,20 +322,25 @@ The prediction response includes:
 
 ## Testing
 
-Run backend tests from the project root:
+### Backend Tests
+
+Run from the project root:
 
 ```bash
 pytest
 ```
 
-Run frontend lint checks:
+### Frontend Lint
+
+Run inside the frontend directory:
 
 ```bash
-cd frontend
 npm run lint
 ```
 
-Create a production frontend build:
+### Production Build
+
+Run inside the frontend directory:
 
 ```bash
 npm run build
@@ -384,12 +382,12 @@ CreditLens is an educational and portfolio project.
 
 **Aashay Rishuraj**
 
-- GitHub: [@AashayRishuraj](https://github.com/AashayRishuraj)
-- LinkedIn: [Aashay Rishuraj](https://www.linkedin.com/in/aashay-rishuraj/)
-- Instagram: [@ig_aashay.arr](https://www.instagram.com/ig_aashay.arr/)
+- **GitHub:** [@AashayRishuraj](https://github.com/AashayRishuraj)
+- **LinkedIn:** [Aashay Rishuraj](https://www.linkedin.com/in/aashay-rishuraj/)
+- **Instagram:** [@ig_aashay.arr](https://www.instagram.com/ig_aashay.arr/)
 
 ---
 
 \<p align="center">   Built with Python, Machine Learning and a passion for data-driven problem solving. \</p>
 
-\<p align="center">   \<strong>CreditLens — Turning Credit Data into Explainable Risk Insights.\</strong> \</p>
+\<p align="center">   \*\*CreditLens — Turning Credit Data into Explainable Risk Insights.\*\* \</p>
