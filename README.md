@@ -1,19 +1,10 @@
+![CreditLens — Credit Risk Intelligence & Loan Default Prediction](frontend/public/creditlens-banner.png)
+
 # CreditLens — Credit Risk Intelligence & Loan Default Prediction
 
+**An end-to-end machine learning platform for credit risk assessment, loan default probability prediction, model explainability and data-driven risk insights.**
 
-
-\<p align="center">
-&#x20; An end-to-end machine learning platform for credit risk assessment, loan default probability prediction, model explainability and data-driven risk insights.
-\</p>
-
-\<p align="center">
-&#x20; ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white))
-&#x20; ![XGBoost]\([https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=xgboost&logoColor=white](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge\&logo=xgboost\&logoColor=white))
-&#x20; ![FastAPI]\([https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white))
-&#x20; ![Next.js]\([https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white))
-&#x20; ![TypeScript]\([https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white))
-&#x20; ![SHAP]\([https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge))
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=xgboost&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=for-the-badge)
 
 ---
 
@@ -45,14 +36,14 @@ The project is developed as an educational and professional portfolio demonstrat
 
 CreditLens includes six interactive dashboard sections:
 
-| Section            | Description                                                                    |
-| ------------------ | ------------------------------------------------------------------------------ |
-| Overview           | Key project metrics, credit risk distribution and model insights.              |
-| Risk Assessment    | Interactive customer input form and individual default probability prediction. |
-| Customer Analytics | Customer characteristics, repayment patterns and credit behaviour.             |
-| Model Performance  | Model evaluation, classification metrics and calibration results.              |
-| Explainability     | SHAP-based feature importance and model interpretation.                        |
-| Dataset Explorer   | Dataset characteristics, distributions and analytical insights.                |
+| Section | Description |
+|---|---|
+| Overview | Key project metrics, credit risk distribution and model insights. |
+| Risk Assessment | Interactive customer input form and individual default probability prediction. |
+| Customer Analytics | Customer characteristics, repayment patterns and credit behaviour. |
+| Model Performance | Model evaluation, classification metrics and calibration results. |
+| Explainability | SHAP-based feature importance and model interpretation. |
+| Dataset Explorer | Dataset characteristics, distributions and analytical insights. |
 
 ## Machine Learning Performance
 
@@ -60,17 +51,17 @@ The final model is an optimized XGBoost classifier with Platt probability calibr
 
 ### Final Test Set Results
 
-| Metric                   | Result |
-| ------------------------ | -----: |
-| Accuracy                 | 78.17% |
-| Precision                | 50.53% |
-| Recall                   | 61.42% |
-| F1-Score                 | 55.44% |
-| Balanced Accuracy        | 72.17% |
-| ROC-AUC                  | 79.36% |
-| PR-AUC                   | 56.57% |
+| Metric | Result |
+|---|---:|
+| Accuracy | 78.17% |
+| Precision | 50.53% |
+| Recall | 61.42% |
+| F1-Score | 55.44% |
+| Balanced Accuracy | 72.17% |
+| ROC-AUC | 79.36% |
+| PR-AUC | 56.57% |
 | Brier Score (Calibrated) | 0.1327 |
-| Log Loss (Calibrated)    | 0.4220 |
+| Log Loss (Calibrated) | 0.4220 |
 
 ### Model Configuration
 
@@ -117,19 +108,19 @@ These results are descriptive assessments of model behaviour and should not be i
 
 ## Technology Stack
 
-| Category             | Technologies                                         |
-| -------------------- | ---------------------------------------------------- |
-| Programming          | Python, TypeScript, SQL                              |
-| Data Processing      | Pandas, NumPy, SciPy                                 |
-| Machine Learning     | Scikit-learn, XGBoost                                |
-| Model Explainability | SHAP                                                 |
+| Category | Technologies |
+|---|---|
+| Programming | Python, TypeScript, SQL |
+| Data Processing | Pandas, NumPy, SciPy |
+| Machine Learning | Scikit-learn, XGBoost |
+| Model Explainability | SHAP |
 | Statistical Analysis | Mann-Whitney U, Kruskal-Wallis, Spearman Correlation |
-| Backend              | FastAPI, Uvicorn, Pydantic                           |
-| Frontend             | Next.js, React, TypeScript                           |
-| Styling              | Tailwind CSS                                         |
-| Visualization        | Recharts, Matplotlib                                 |
-| Testing              | Pytest, ESLint                                       |
-| Version Control      | Git, GitHub                                          |
+| Backend | FastAPI, Uvicorn, Pydantic |
+| Frontend | Next.js, React, TypeScript |
+| Styling | Tailwind CSS |
+| Visualization | Recharts, Matplotlib |
+| Testing | Pytest, ESLint |
+| Version Control | Git, GitHub |
 
 ## Dataset
 
@@ -149,10 +140,10 @@ These results are descriptive assessments of model behaviour and should not be i
 
 ### Target Interpretation
 
-| Value | Meaning    |
-| ----- | ---------- |
-| 0     | No default |
-| 1     | Default    |
+| Value | Meaning |
+|---|---|
+| 0 | No default |
+| 1 | Default |
 
 The dataset contains customer demographic information, credit limits, repayment status, bill amounts and previous payment amounts.
 
@@ -304,11 +295,11 @@ The backend must be running and the frontend API configuration must point to the
 
 ## API Endpoints
 
-| Method | Endpoint   | Description                                      |
-| ------ | ---------- | ------------------------------------------------ |
-| GET    | `/`        | API information                                  |
-| GET    | `/health`  | Model and API health status                      |
-| POST   | `/predict` | Generate an individual credit default prediction |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | API information |
+| GET | `/health` | Model and API health status |
+| POST | `/predict` | Generate an individual credit default prediction |
 
 The prediction response includes:
 
@@ -388,6 +379,6 @@ CreditLens is an educational and portfolio project.
 
 ---
 
-\<p align="center">   Built with Python, Machine Learning and a passion for data-driven problem solving. \</p>
+**Built with Python, Machine Learning and a passion for data-driven problem solving.**
 
-\<p align="center">   \*\*CreditLens — Turning Credit Data into Explainable Risk Insights.\*\* \</p>
+**CreditLens — Turning Credit Data into Explainable Risk Insights.**
