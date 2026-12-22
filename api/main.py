@@ -1,8 +1,8 @@
-
 """FastAPI backend for the CreditLens application."""
 
-from pathlib import Path
 import logging
+import os
+from pathlib import Path
 
 import joblib
 import numpy as np
@@ -35,20 +35,34 @@ app = FastAPI(
     version="1.0.0",
 )
 
+
+# ============================================================
+# 2. CORS CONFIGURATION
+# ============================================================
+
+allowed_origins = [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+]
+
+frontend_origin = os.getenv("FRONTEND_ORIGIN")
+
+if frontend_origin:
+    allowed_origins.append(frontend_origin.rstrip("/"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
 
+logger.info("CORS allowed origins: %s", allowed_origins)
+
 
 # ============================================================
-# 2. INPUT SCHEMA
+# 3. INPUT SCHEMA
 # ============================================================
 
 class CustomerInput(BaseModel):
@@ -85,12 +99,14 @@ class CustomerInput(BaseModel):
     @classmethod
     def validate_finite_values(cls, value):
         if not np.isfinite(value):
-            raise ValueError("All values must be finite numbers.")
+            raise ValueError(
+                "All values must be finite numbers."
+            )
         return value
 
 
 # ============================================================
-# 3. LOAD MODEL BUNDLE
+# 4. LOAD MODEL BUNDLE
 # ============================================================
 
 def load_model_bundle():
@@ -134,7 +150,10 @@ try:
 
     logger.info("CreditLens model loaded successfully.")
     logger.info("Model threshold: %.2f", THRESHOLD)
-    logger.info("Expected features: %d", len(FEATURE_COLUMNS))
+    logger.info(
+        "Expected features: %d",
+        len(FEATURE_COLUMNS),
+    )
 
 except Exception:
     logger.exception("Unable to load the model bundle.")
@@ -142,7 +161,7 @@ except Exception:
 
 
 # ============================================================
-# 4. MODEL PREDICTION
+# 5. MODEL PREDICTION
 # ============================================================
 
 def predict_customer(customer_data: dict):
@@ -217,7 +236,7 @@ def predict_customer(customer_data: dict):
 
 
 # ============================================================
-# 5. API ENDPOINTS
+# 6. API ENDPOINTS
 # ============================================================
 
 @app.get("/")
@@ -259,9 +278,10 @@ def predict(customer: CustomerInput):
             ),
         }
 
-    except Exception as exc:
+    except Exception:
         logger.exception("Prediction endpoint error.")
+
         raise HTTPException(
             status_code=500,
             detail="Prediction could not be completed.",
-        ) from exc
+        )
